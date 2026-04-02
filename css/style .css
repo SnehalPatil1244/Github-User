@@ -1,0 +1,114 @@
+body {
+    background: linear-gradient(135deg, #0f172a, #1e1b4b);
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+}
+
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.05);
+    color: white;
+}
+
+.search-box button {
+    border-radius: 10px;
+}
+
+
+.card-custom {
+    position: relative;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(139,92,246,0.4);
+}
+
+.avatar img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #8b5cf6;
+}
+
+
+.info {
+    flex: 1;
+    min-width: 0;
+}
+
+.info h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.info p {
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.stats span {
+    font-weight: bold;
+}
+
+
+.repos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.repo {
+    background: #334155;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; }
+
+.repo:hover {
+    background: #8b5cf6;
+}
+
+
+@media(max-width: 576px) {
+    .card-custom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .stats {
+        justify-content: center;
+    }
+}
